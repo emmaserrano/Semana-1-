@@ -12,7 +12,7 @@ public class Main {
 
         System.out.println(estudiante1.descripcion());
 
-        // Crear estudiante con constructor con parámetros
+        // Crear estudiante con constructor con parametros
         Estudiante estudiante2 = new Estudiante("Cecilia Urroz", "2025-002", 99);
 
         System.out.println("\n" + estudiante2);
